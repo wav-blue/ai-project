@@ -10,40 +10,18 @@ OpenAI 서비스를 이용한 인간성이 느껴지는 답변으로 연애의 �
 
 ## 기술 스택
 
-#### 공통
-
-<img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white]"/> <img src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=Typescript&logoColor=white]"/>
-
-#### AI
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=OpenAI&logoColor=white]"/> <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white]"/> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=Flask&logoColor=white]"/> 
-
-#### FRONT
-
-1. 프레임워크
-
-   <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=white]"/> <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=Next.js&logoColor=white]"/>
-
-2. 전역상태관리
-
-   <img src="https://img.shields.io/badge/Redux-CC6699?style=for-the-badge&logo=Redux&logoColor=white]"/>
-
-3. 스타일링
-
-   <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=for-the-badge&logo=TailwindCSS&logoColor=white]"/>
+| 구분 | 기술 스택 |
+| --- | --- |
+| 공통 | npm, TypeScript |
+| AI | OpenAI, TensorFlow, Flask |
+| FRONT - 프레임워크 | React, Next.js |
+| FRONT - 전역 상태 관리 | Redux |
+| FRONT - 스타일링 | Tailwind CSS |
+| BACK - 서버 구축 | Node.js, NestJS |
+| BACK - 데이터베이스 | MySQL, MongoDB, Amazon RDS, Amazon S3 |
 
 - Presigned-Url(S3)
 - React-query, React-Quill 라이브러리 활용
-
-#### BACK
-
-1. 서버 구축
-
-   <img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white]"/>
-
-2. 데이터베이스
-
-   <img src="https://img.shields.io/badge/MySQL-5294E2?style=for-the-badge&logo=MySQL&logoColor=white]"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=MySQL&logoColor=white]"/> <img src="https://img.shields.io/badge/Amazon RDS-527FFF?style=for-the-badge&logo=Amazon RDS&logoColor=white]"/> <img src="https://img.shields.io/badge/Amazon S3-569A31?style=for-the-badge&logo=Amazon S3&logoColor=white]"/>
 
 #### 사용한 모델 및 데이터셋
 
@@ -61,7 +39,13 @@ OpenAI 서비스를 이용한 인간성이 느껴지는 답변으로 연애의 �
 | 박수진 | 백엔드/AI(model)    |
 | 최원민 | 백엔드              |
 
-<br/>
+## 담당
+
+| 구분 | 담당 업무 |
+| --- | --- |
+| Back-end | 댓글 및 댓글 신고 API 개발<br>전역 필터, 로깅 등 공통 모듈 설정 |
+| AI | TensorFlow 기반 사전 학습 모델 파인튜닝<br>Flask 기반 AI 서버 API 개발 (Python) |
+| 기타 | 프로젝트 배포<br>공용 DB 관리<br>Front-end 일부 기능 개발 지원 |
 
 ## 주요 기능
 
@@ -83,7 +67,7 @@ OpenAI 서비스를 이용한 인간성이 느껴지는 답변으로 연애의 �
 - 게시글 목록 조회
 - 게시글의 상세 조회 및 작성, 수정, 삭제 기능
 - 댓글 작성 및 삭제
-- 긍/부정 분석한 댓글의 성향 표시
+- 긍/부정 분석한 댓글의 성향 표시 (직접 fine-tuning 진행한 모델 사용)
 
 #### 결제 시스템
 
